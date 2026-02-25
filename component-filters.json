@@ -11,6 +11,7 @@
       "accordion",
       "action-button",
       "button",
+      "marks",
       "cards",
       "carousel",
       "columns",
@@ -62,6 +63,7 @@
     "id": "column",
     "components": [
       "button",
+      "marks",
       "image",
       "text",      
       "title",
